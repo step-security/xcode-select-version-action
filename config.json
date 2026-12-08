@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "MobileDevOps/xcode-select-version-action",
+    "synced_tag": "v1.1.0",
+    "synced_commit": "7b50160de7c8bd6a8c4ee2c2e6b5ee0983886c0b",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "build"
+  }
+}
